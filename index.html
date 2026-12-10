@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    name="description"
+    content="Responsive product pricing cards with an accessible Monthly and Yearly billing toggle, highlighted Popular plan, and smooth hover transitions."
+  >
+  <title>Flexible Plans &amp; Pricing | Responsive Pricing Cards</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="page-header">
+    <div class="container">
+      <p class="eyebrow">Transparent Plans</p>
+      <h1>Simple, Flexible Pricing</h1>
+      <p class="page-subtitle">
+        Pick the workspace tier that fits your stage. Switch to yearly billing anytime to save 20%.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <section class="pricing-section container" aria-labelledby="plans-heading">
+      <div class="section-controls">
+        <h2 id="plans-heading">Choose Your Plan</h2>
+
+        <div class="billing-toggle" role="group" aria-label="Billing period">
+          <button
+            type="button"
+            id="monthly"
+            class="toggle-btn active"
+            data-period="monthly"
+            aria-pressed="true"
+          >
+            Monthly
+          </button>
+          <button
+            type="button"
+            id="yearly"
+            class="toggle-btn"
+            data-period="yearly"
+            aria-pressed="false"
+          >
+            Yearly <span class="save-badge">Save 20%</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Plan 1: Starter -->
+        <article class="pricing-card">
+          <div class="card-head">
+            <h3>Starter</h3>
+            <p class="plan-tagline">Essential tools for solo learners and personal side projects.</p>
+          </div>
+
+          <div class="price-block">
+            <p class="price-row">
+              <span class="currency" aria-hidden="true">$</span>
+              <span class="price" data-monthly="15" data-yearly="144">15</span>
+              <span class="unit">per month</span>
+            </p>
+            <p
+              class="billing-note"
+              data-monthly-note="Billed monthly, cancel anytime"
+              data-yearly-note="Save $36 per year (20% off)"
+            >
+              Billed monthly, cancel anytime
+            </p>
+          </div>
+
+          <ul class="feature-list">
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 1 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0z" clip-rule="evenodd"/></svg>
+              </span>
+              Up to 3 active workspaces
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 1 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0z" clip-rule="evenodd"/></svg>
+              </span>
+              10 GB cloud asset storage
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 1 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0z" clip-rule="evenodd"/></svg>
+              </span>
+              Automated daily backups
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 1 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0z" clip-rule="evenodd"/></svg>
+              </span>
+              Custom subdomain hosting
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 1 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0z" clip-rule="evenodd"/></svg>
+              </span>
+              Standard email support
+            </li>
+          </ul>
+
+          <button type="button" class="cta-btn" data-plan="Starter">Start with Starter</button>
+        </article>
+
+        <!-- Plan 2: Pro (Popular) -->
+        <article class="pricing-card is-popular">
+          <div class="popular-ribbon">Popular</div>
+
+          <div class="card-head">
+            <h3>Pro</h3>
+            <p class="plan-tagline">Built for growing creators and developers shipping weekly.</p>
+          </div>
+
+          <div class="price-block">
+            <p class="price-row">
+              <span class="currency" aria-hidden="true">$</span>
+              <span class="price" data-monthly="35" data-yearly="336">35</span>
+              <span class="unit">per month</span>
+            </p>
+            <p
+              class="billing-note"
+              data-monthly-note="Billed monthly, cancel anytime"
+              data-yearly-note="Save $84 per year (20% off)"
+            >
+              Billed monthly, cancel anytime
+            </p>
+          </div>
+
+          <ul class="feature-list">
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 1 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0z" clip-rule="evenodd"/></svg>
+              </span>
+              Unlimited active workspaces
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 1 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0z" clip-rule="evenodd"/></svg>
+              </span>
+              100 GB high-speed storage
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 1 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0z" clip-rule="evenodd"/></svg>
+              </span>
+              Custom domains with free SSL
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 1 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0z" clip-rule="evenodd"/></svg>
+              </span>
+              Real-time analytics dashboard
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 1 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0z" clip-rule="evenodd"/></svg>
+              </span>
+              Priority chat &amp; email support
+            </li>
+          </ul>
+
+          <button type="button" class="cta-btn cta-btn-primary" data-plan="Pro">Choose Pro</button>
+        </article>
+
+        <!-- Plan 3: Team -->
+        <article class="pricing-card">
+          <div class="card-head">
+            <h3>Team</h3>
+            <p class="plan-tagline">Collaborative controls and shared billing for small teams.</p>
+          </div>
+
+          <div class="price-block">
+            <p class="price-row">
+              <span class="currency" aria-hidden="true">$</span>
+              <span class="price" data-monthly="75" data-yearly="720">75</span>
+              <span class="unit">per month</span>
+            </p>
+            <p
+              class="billing-note"
+              data-monthly-note="Billed monthly, cancel anytime"
+              data-yearly-note="Save $180 per year (20% off)"
+            >
+              Billed monthly, cancel anytime
+            </p>
+          </div>
+
+          <ul class="feature-list">
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 1 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0z" clip-rule="evenodd"/></svg>
+              </span>
+              Up to 10 team seats included
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 1 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0z" clip-rule="evenodd"/></svg>
+              </span>
+              1 TB shared workspace storage
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 1 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0z" clip-rule="evenodd"/></svg>
+              </span>
+              Role-based access permissions
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 1 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0z" clip-rule="evenodd"/></svg>
+              </span>
+              Audit logs &amp; version history
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 1 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0z" clip-rule="evenodd"/></svg>
+              </span>
+              Dedicated onboarding specialist
+            </li>
+          </ul>
+
+          <button type="button" class="cta-btn" data-plan="Team">Choose Team</button>
+        </article>
+      </div>
+
+      <p id="selection-status" class="selection-status" role="status" aria-live="polite" hidden></p>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <div class="container">
+      <p>Sample fictional plans for demonstration &middot; All prices in USD</p>
+    </div>
+  </footer>
+</body>
+</html>
